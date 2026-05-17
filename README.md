@@ -30,9 +30,31 @@ Pairs with [`aipm-client-research`](https://github.com/BrettZuke/aipm-client-res
 
 - `marketing-sop/SKILL.md` — `/marketing-sop` command routes any marketing task to the right framework
 
-### `sales/` — coming soon
+### `playbook/` — the synthesis (3,197 lessons)
 
-Jeremy Miner (NEPQ) and Stecko frameworks in progress. See `sales/README.md`.
+Distilled marketing, sales, and offer-building principles synthesized from extensive public content of established growth operators. 17 thematic category files plus an index.
+
+| File | Use it for |
+|---|---|
+| `Ad_Strategy.md` | Cold ads, creative testing, hook iteration |
+| `Anti-Positioning.md` | Repelling wrong buyers, micro-niche, income-gating |
+| `Authority_Building.md` | Building trust through content, proof structure |
+| `CTAs.md` | Call-to-action mechanics |
+| `Content_Structure.md` | Long-form vs short-form, video architecture |
+| `Contrarian_Reframes.md` | Reframing objections, polarity hooks |
+| `Hooks_Openers.md` | First 3-5 seconds, pattern interrupts |
+| `Lead_Magnets.md` | What converts, interactive vs static |
+| `Lifestyle_Proof.md` | Showing results without flexing |
+| `Mindset_Identity.md` | Internal frame, identity reinforcement |
+| `Named_Frameworks.md` | Proprietary methodologies, framework design |
+| `Offers_Funnels.md` | Offer architecture, ascension paths |
+| `Pricing_Value_Framing.md` | Anchoring, value stacking, payment plans |
+| `Sales_Call_Qualifier.md` | Disqualification, urgency, objection prevention |
+| `Scaling_Operations.md` | Hiring sequence, team structure, $100K → $1M/mo |
+| `Story_Origin.md` | Origin story mechanics, vulnerability calibration |
+| `Other.md` | Lessons that don't fit one category |
+
+See `playbook/README.md` for the full lookup index.
 
 ---
 
@@ -83,5 +105,5 @@ Use it. Pressure-test it. Ship things.
 If you're an AIPM student and you've adapted one of these for a specific niche or built on top, open a PR — that's how the doctrine compounds.
 
 Two rules:
-1. **Don't republish other people's IP verbatim.** Reference Jeremy Miner's NEPQ; don't paste his course content. Structure > quoted material.
+1. **Don't republish other people's IP verbatim.** Reference frameworks by name and link to source; don't paste paid course content. Structure > quoted material.
 2. **Strip client-specific data.** Generalize before contributing — no real client names, handles, revenue, or private offer details.
