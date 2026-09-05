@@ -1,3 +1,15 @@
+# This moved
+
+Everything here now lives inside **[AIPM-Complete-Setup](https://github.com/BrettZuke/AIPM-Complete-Setup)**, in `02-outreach/marketing-sops`.
+
+Clone that instead. It is kept up to date and scanned before every push; this copy is not.
+
+```bash
+git clone https://github.com/BrettZuke/AIPM-Complete-Setup.git
+```
+
+---
+
 # AIPM Marketing & Sales SOPs
 
 Battle-tested marketing and sales doctrine for AIPM students. Drop the skill into Claude Code and your Claude becomes a marketing operator that follows real frameworks instead of generic AI advice.
